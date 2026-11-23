@@ -1,0 +1,96 @@
+// ============================================
+// Themes: Light & Dark Mode Tokens
+// ============================================
+
+:root,
+[data-theme="light"] {
+  // Brand
+  --color-primary: #C62828;
+  --color-primary-hover: #93000E;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #FFEDEA;
+  --color-on-primary-container: #410003;
+  --color-primary-glow: rgba(198, 40, 40, 0.25);
+
+  // Surfaces
+  --color-surface: #FFFFFF;
+  --color-surface-container-low: #F8F8F8;
+  --color-surface-container: #F0F0F0;
+  --color-surface-container-high: #E4E2E1;
+  --color-surface-inverse: #242424;
+  --color-on-surface-inverse: #FFFFFF;
+
+  // Texts
+  --color-on-surface: #242424;
+  --color-on-surface-variant: #666666;
+  --color-on-surface-subtle: #8E8E93;
+
+  // Borders & Dividers
+  --color-outline: #ADABAA;
+  --color-outline-variant: #E4E2E1;
+
+  // Elements
+  --header-bg: rgba(255, 255, 255, 0.88);
+  --header-border: rgba(228, 226, 225, 0.9);
+  --card-bg: #FFFFFF;
+  --card-bg-subtle: #F8F8F8;
+  --card-border: #E4E2E1;
+  --card-hover-border: #C62828;
+  --badge-bg: #F0F0F0;
+  --badge-text: #410003;
+
+  // Shadows
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.08);
+
+  // Success
+  --color-success: #1B5E20;
+  --color-on-success: #FFFFFF;
+}
+
+[data-theme="dark"] {
+  // Brand
+  --color-primary: #E53935;
+  --color-primary-hover: #B71C1C;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #3E1012;
+  --color-on-primary-container: #FFCDD2;
+  --color-primary-glow: rgba(229, 57, 53, 0.35);
+
+  // Surfaces
+  --color-surface: #0E0F12;
+  --color-surface-container-low: #15161A;
+  --color-surface-container: #1C1E24;
+  --color-surface-container-high: #262930;
+  --color-surface-inverse: #F3F4F6;
+  --color-on-surface-inverse: #121212;
+
+  // Texts
+  --color-on-surface: #F3F4F6;
+  --color-on-surface-variant: #9CA3AF;
+  --color-on-surface-subtle: #6B7280;
+
+  // Borders & Dividers
+  --color-outline: #4B5563;
+  --color-outline-variant: #262830;
+
+  // Elements
+  --header-bg: rgba(14, 15, 18, 0.88);
+  --header-border: rgba(38, 40, 48, 0.9);
+  --card-bg: #15161A;
+  --card-bg-subtle: #1C1E24;
+  --card-border: #262830;
+  --card-hover-border: #E53935;
+  --badge-bg: #231B1D;
+  --badge-text: #FFCDD2;
+
+  // Shadows
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.6);
+
+  // Success
+  --color-success: #2E7D32;
+  --color-on-success: #FFFFFF;
+}
